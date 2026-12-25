@@ -2,7 +2,7 @@
 <defs>
 <pattern id="dots" width="38" height="38" patternUnits="userSpaceOnUse"><circle cx="19" cy="19" r="1.2" fill="#EDE9FF" opacity=".13"/></pattern>
 <radialGradient id="glow"><stop offset="0" stop-color="#A78BFA" stop-opacity=".22"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/></radialGradient>
-<linearGradient id="rule"><stop offset="0" stop-color="#FBBF24"/><stop offset="1" stop-color="#FBBF24" stop-opacity="0"/></linearGradient>
+<linearGradient id="rule"><stop offset="0" stop-color="#60A5FA"/><stop offset="1" stop-color="#60A5FA" stop-opacity="0"/></linearGradient>
 <clipPath id="card"><rect width="1200" height="400" rx="14"/></clipPath>
 <clipPath id="typed"><rect class="type" x="80" y="285" width="472" height="40"/></clipPath>
 </defs>
@@ -12,17 +12,16 @@
 @keyframes type{from{transform:scaleX(0)}}
 @keyframes move{from{transform:translateX(-468px)}}
 @keyframes blink{to{opacity:0}}
-.cur{animation:blink 1.1s steps(2,jump-none) infinite}
-@media (prefers-reduced-motion:reduce){.type,.caret,.cur{animation:none}}
+@media (prefers-reduced-motion:reduce){.type,.caret{animation:none}}
 </style>
 <g clip-path="url(#card)">
 <rect width="1200" height="400" fill="#090912"/><rect width="1200" height="400" fill="url(#dots)"/>
 <ellipse cx="965" cy="200" rx="330" ry="270" fill="url(#glow)"/>
-<path d="M868 128L944 200L868 272" fill="none" stroke="#A78BFA" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/><rect class="cur" x="972" y="264" width="96" height="16" rx="8" fill="#FBBF24"/>
+<path d="M868 128L944 200L868 272" fill="none" stroke="#A78BFA" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/><rect x="972" y="264" width="96" height="16" rx="8" fill="#60A5FA"/>
 <text x="80" y="170" font-family="'Playfair Display',Georgia,'Times New Roman',serif" font-size="66" fill="#EDE9FF" textLength="650" lengthAdjust="spacingAndGlyphs">Mohamed Lamine Tbal</text>
 <text x="82" y="222" font-family="'DM Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="27" fill="#A78BFA">Software Engineer</text>
 <rect x="82" y="248" width="330" height="2" fill="url(#rule)"/>
 <text x="82" y="311" clip-path="url(#typed)" font-family="Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="20" fill="#EDE9FF" fill-opacity=".72" textLength="468" lengthAdjust="spacingAndGlyphs">Solid software starts with simple code.</text>
-<rect class="caret" x="556" y="292" width="2" height="25" fill="#FBBF24"/>
+<rect class="caret" x="556" y="292" width="2" height="25" fill="#60A5FA"/>
 </g>
 </svg>

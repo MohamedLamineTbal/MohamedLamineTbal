@@ -10,7 +10,27 @@ Welcome to my GitHub! I'm Mohamed Lamine, a software engineer who enjoys turning
 
 ## <img src="icons/tech.svg" width="22" alt=""> Tech stack
 
-![Tech stack: Python, TypeScript, Java, React, Next.js, Vite, Tailwind CSS, NestJS, FastAPI, Swagger, PostgreSQL, MySQL, MongoDB, Firestore, Docker, GCP, Git](stack.svg)
+![Python](https://img.shields.io/badge/Python-13132A?style=for-the-badge&logo=python&logoColor=A78BFA)
+![TypeScript](https://img.shields.io/badge/TypeScript-13132A?style=for-the-badge&logo=typescript&logoColor=A78BFA)
+![Java](https://img.shields.io/badge/Java-13132A?style=for-the-badge&logo=openjdk&logoColor=A78BFA)
+
+![React](https://img.shields.io/badge/React-13132A?style=for-the-badge&logo=react&logoColor=A78BFA)
+![Next.js](https://img.shields.io/badge/Next.js-13132A?style=for-the-badge&logo=nextdotjs&logoColor=A78BFA)
+![Vite](https://img.shields.io/badge/Vite-13132A?style=for-the-badge&logo=vite&logoColor=A78BFA)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-13132A?style=for-the-badge&logo=tailwindcss&logoColor=A78BFA)
+
+![NestJS](https://img.shields.io/badge/NestJS-13132A?style=for-the-badge&logo=nestjs&logoColor=A78BFA)
+![FastAPI](https://img.shields.io/badge/FastAPI-13132A?style=for-the-badge&logo=fastapi&logoColor=A78BFA)
+![Swagger](https://img.shields.io/badge/Swagger-13132A?style=for-the-badge&logo=swagger&logoColor=A78BFA)
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-13132A?style=for-the-badge&logo=postgresql&logoColor=A78BFA)
+![MySQL](https://img.shields.io/badge/MySQL-13132A?style=for-the-badge&logo=mysql&logoColor=A78BFA)
+![MongoDB](https://img.shields.io/badge/MongoDB-13132A?style=for-the-badge&logo=mongodb&logoColor=A78BFA)
+![Firestore](https://img.shields.io/badge/Firestore-13132A?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0E3OEJGQSIgZD0iTTMgNkwxMiAyTDIxIDZWMTBMMTIgNkwzIDEwWk0zIDEzTDEyIDlMMjEgMTNWMTdMMTIgMTNMMyAxN1pNMTIgMThMMTUuMzcwIDE2LjUwMEwxOS44ODAgMTguNTAwTDEyIDIyWiIvPjwvc3ZnPg%3D%3D&logoColor=A78BFA)
+
+![Docker](https://img.shields.io/badge/Docker-13132A?style=for-the-badge&logo=docker&logoColor=A78BFA)
+![GCP](https://img.shields.io/badge/GCP-13132A?style=for-the-badge&logo=googlecloud&logoColor=A78BFA)
+![Git](https://img.shields.io/badge/Git-13132A?style=for-the-badge&logo=git&logoColor=A78BFA)
 
 ## <img src="icons/stats.svg" width="22" alt=""> GitHub stats
 

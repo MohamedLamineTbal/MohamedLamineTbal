@@ -6,6 +6,7 @@ Welcome to my GitHub! I'm Mohamed Lamine, a software engineer who enjoys turning
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-A78BFA?style=flat-square)](https://www.linkedin.com/in/mohamed-lamine-tbal/)
 [![X](https://img.shields.io/badge/X-A78BFA?style=flat-square&logo=x&logoColor=090912)](https://x.com/M_LamineTbal)
+[![Gmail](https://img.shields.io/badge/Gmail-A78BFA?style=flat-square&logo=gmail&logoColor=090912)](mailto:mohamedlaminetbal@gmail.com)
 
 ## Tech stack
 

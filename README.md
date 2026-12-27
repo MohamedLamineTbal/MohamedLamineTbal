@@ -13,6 +13,7 @@ Welcome to my GitHub! I'm Mohamed Lamine, a software engineer who enjoys turning
 ![Python](https://img.shields.io/badge/Python-13132A?style=for-the-badge&logo=python&logoColor=A78BFA)
 ![TypeScript](https://img.shields.io/badge/TypeScript-13132A?style=for-the-badge&logo=typescript&logoColor=A78BFA)
 ![Java](https://img.shields.io/badge/Java-13132A?style=for-the-badge&logo=openjdk&logoColor=A78BFA)
+![PHP](https://img.shields.io/badge/PHP-13132A?style=for-the-badge&logo=php&logoColor=A78BFA)
 
 ![React](https://img.shields.io/badge/React-13132A?style=for-the-badge&logo=react&logoColor=A78BFA)
 ![Next.js](https://img.shields.io/badge/Next.js-13132A?style=for-the-badge&logo=nextdotjs&logoColor=A78BFA)
@@ -21,6 +22,7 @@ Welcome to my GitHub! I'm Mohamed Lamine, a software engineer who enjoys turning
 
 ![NestJS](https://img.shields.io/badge/NestJS-13132A?style=for-the-badge&logo=nestjs&logoColor=A78BFA)
 ![FastAPI](https://img.shields.io/badge/FastAPI-13132A?style=for-the-badge&logo=fastapi&logoColor=A78BFA)
+![Laravel](https://img.shields.io/badge/Laravel-13132A?style=for-the-badge&logo=laravel&logoColor=A78BFA)
 ![Swagger](https://img.shields.io/badge/Swagger-13132A?style=for-the-badge&logo=swagger&logoColor=A78BFA)
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-13132A?style=for-the-badge&logo=postgresql&logoColor=A78BFA)
